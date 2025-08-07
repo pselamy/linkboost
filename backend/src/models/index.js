@@ -36,10 +36,10 @@ db.CampaignAssignment.belongsTo(db.Campaign, { foreignKey: 'campaignId', as: 'ca
 db.User.hasMany(db.CampaignAssignment, { foreignKey: 'workerId', as: 'assignments' });
 db.CampaignAssignment.belongsTo(db.User, { foreignKey: 'workerId', as: 'worker' });
 
-db.CampaignAssignment.hasMany(db.Click, { foreignKey: 'assignmentId', as: 'clicks' });
+db.CampaignAssignment.hasMany(db.Click, { foreignKey: 'assignmentId', as: 'clickRecords' });
 db.Click.belongsTo(db.CampaignAssignment, { foreignKey: 'assignmentId', as: 'assignment' });
 
-db.CampaignAssignment.hasMany(db.Sale, { foreignKey: 'assignmentId', as: 'sales' });
+db.CampaignAssignment.hasMany(db.Sale, { foreignKey: 'assignmentId', as: 'saleRecords' });
 db.Sale.belongsTo(db.CampaignAssignment, { foreignKey: 'assignmentId', as: 'assignment' });
 
 db.User.hasMany(db.Transaction, { foreignKey: 'userId', as: 'transactions' });

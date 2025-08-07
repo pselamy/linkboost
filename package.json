@@ -2,8 +2,11 @@
   "name": "linkboost",
   "version": "0.1.0",
   "description": "A platform for paid link promotion where workers earn based on engagement",
-  "main": "index.js",
   "scripts": {
+    "dev": "./start-dev.sh",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {

@@ -1,0 +1,24 @@
+{
+  "name": "linkboost",
+  "version": "0.1.0",
+  "description": "A platform for paid link promotion where workers earn based on engagement",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pselamy/linkboost.git"
+  },
+  "keywords": [
+    "link-promotion",
+    "affiliate-marketing",
+    "engagement-tracking"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/pselamy/linkboost/issues"
+  },
+  "homepage": "https://github.com/pselamy/linkboost#readme"
+}
